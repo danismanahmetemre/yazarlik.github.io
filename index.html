@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hollywood Tekniğiyle Uygulamalı Yazarlık Atölyesi — Davetlisiniz</title>
+  <meta name="description" content="31 Ağustos Pazar 13:00 — Nişantaşı Bars Studio. Ücretsiz katılım için WhatsApp'tan mesaj atarak kaydınızı yaptırın." />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="Hollywood Tekniğiyle Uygulamalı Yazarlık Atölyesi" />
+  <meta property="og:description" content="31 Ağustos Pazar 13:00 — Nişantaşı Bars Studio. Ücretsiz katılım için WhatsApp'tan mesaj atarak kaydınızı yaptırın." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/fde68a/78350f&text=Uygulamali+Yazarlik+Atolyesi" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta name="theme-color" content="#fb923c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff7ed;
+      --card:#ffffff;
+      --muted:#78350f;
+      --acc:#fb923c;
+      --text:#431407;
+      --ring:rgba(251,146,60,.35)
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      background:linear-gradient(135deg,#fff7ed 0%,#ffedd5 50%,#fed7aa 100%);
+      color:var(--text);
+      line-height:1.6
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header.hero{padding:48px 0 24px}
+    .hero-inner{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
+    .title{font-size:clamp(28px,4.5vw,54px);line-height:1.1;margin:14px 0 10px;font-weight:800;color:#c2410c}
+    .subtitle{font-size:clamp(16px,2.2vw,20px);color:#9a3412;margin:0 0 20px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,255,255,.98));border:1px solid rgba(0,0,0,.05);border-radius:22px;backdrop-filter:blur(6px);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 18px;border-radius:14px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:.2s}
+    .btn-primary{background:var(--acc);color:#ffffff}
+    .btn-primary:hover{filter:brightness(1.08)}
+    .btn-ghost{background:transparent;border-color:#fdba74;color:#c2410c}
+    .btn-ghost:hover{border-color:#fb923c}
+    .details{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .tile{padding:14px;border:1px solid rgba(0,0,0,.05);background:#fff7ed;border-radius:14px}
+    .kicker{letter-spacing:.12em;text-transform:uppercase;color:#ea580c;font-weight:700;font-size:12px}
+    .countdown{font-variant-numeric:tabular-nums;color:#c2410c}
+    .shadow-ring{box-shadow:0 0 0 10px var(--ring)}
+    .section{padding:36px 0}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .list{margin:0;padding-left:1.2em}
+    .list li{margin:.35em 0}
+    footer{padding:40px 0;color:var(--muted);text-align:center}
+    @media (max-width:860px){.hero-inner{grid-template-columns:1fr}.details{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-inner">
+        <div>
+          <h1 class="title">Hollywood Tekniğiyle<br/>UYGULAMALI YAZARLIK ATÖLYESİ</h1>
+          <p class="subtitle">31 Ağustos Pazar • Saat 13:00 • Nişantaşı Bars Studio</p>
+          <div class="cta">
+            <a class="btn btn-primary shadow-ring" href="https://wa.me/905446697195?text=Merhaba%2C%20Yazarl%C4%B1k%20At%C3%B6lyesi%20i%C3%A7in%20%C3%BCcretsiz%20kayd%C4%B1m%C4%B1%20olu%C5%9Fturmak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan Ücretsiz Kayıt Ol</a>
+            <a class="btn btn-ghost" href="#detaylar">Detayları Gör</a>
+          </div>
+          <div class="details">
+            <div class="tile"><div class="kicker">Tarih</div><div>31 Ağustos 2025, Pazar</div></div>
+            <div class="tile"><div class="kicker">Saat</div><div>13:00 — 15:00</div></div>
+            <div class="tile"><div class="kicker">Yer</div><div>Nişantaşı Bars Studio</div></div>
+          </div>
+          <p class="subtitle countdown" id="countdown" style="margin-top:10px"></p>
+        </div>
+      </div>
+    </header>
+
+    <section id="detaylar" class="section">
+      <div class="grid-2">
+        <div class="card" style="padding:22px">
+          <h2 style="margin:0 0 8px">Atölyede Neler Var?</h2>
+          <ul class="list">
+            <li><strong>Anlatıcı</strong>: Hikâyeyi anlatan kişinin gücü</li>
+            <li><strong>Tür & Atmosfer</strong>: Öykünün geçtiği yer, zaman ve sosyal çevre</li>
+            <li><strong>Tema & Ana Fikir</strong>: 3 cümlede öykünün özünü anlatma çalışması</li>
+            <li><strong>Bakış Açısı</strong>: Anlatımı belirleyen perspektif</li>
+            <li><strong>Diyalog</strong>: Karakterler arasındaki konuşmaların işlenmesi</li>
+            <li><strong>Olay Akışı</strong>: Hikâyeyi hareketlendiren olay, duygu, ihtiyaç ve çatışmalar</li>
+            <li><strong>Karakterler</strong>: Kahraman, düşman, aşık, kanka ve diğer roller</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:22px">
+          <h2 style="margin:0 0 8px">Katılım & Kayıt</h2>
+          <p>Atölye <strong>ücretsizdir</strong>. Koltuk sayısı sınırlı olduğu için lütfen WhatsApp'tan mesaj atarak kaydınızı yaptırın.</p>
+          <p><a class="btn btn-primary" href="https://wa.me/905446697195?text=Merhaba%2C%20Yazarl%C4%B1k%20At%C3%B6lyesi%20i%C3%A7in%20%C3%BCcretsiz%20kayd%C4%B1m%C4%B1%20olu%C5%9Fturmak%20istiyorum." target="_blank" rel="noopener">Hemen Kaydol</a></p>
+          <p style="margin-top:10px;color:var(--muted)">WhatsApp: <a href="https://wa.me/905446697195" target="_blank" rel="noopener">+90 544 669 71 95</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card" style="padding:22px">
+        <h2 style="margin:0 0 8px">Konum</h2>
+        <p style="color:var(--muted);margin-top:0">Nişantaşı Bars Studio<br/>Teşvikiye Mah. Akkavak Sok. Halilbey Apt. No:19 Kat:7 D:38, 34365 Şişli/İstanbul</p>
+        <p>Yön tarifi: Nişantaşı 4 yol ağzından aşağı Akkavak Sokak’a inerken yaklaşık 150 metre ileride sağda Halilbey Apartmanı’nı göreceksiniz.</p>
+        <div style="position:relative;padding-top:56.25%">
+          <iframe title="Harita" src="https://www.google.com/maps?q=Te%C5%9Fvikiye%20Mah.%20Akkavak%20Sok.%20Halilbey%20Apt.%20No%3A19%20Kat%3A7%20D%3A38%2C%2034365%20%C5%9Ei%C5%9Fli%2F%C4%B0stanbul&output=embed" allowfullscreen loading="lazy" style="position:absolute;inset:0;border:0;width:100%;height:100%;border-radius:14px"></iframe>
+        </div>
+        <p style="margin-top:10px"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Te%C5%9Fvikiye%20Mah.%20Akkavak%20Sok.%20Halilbey%20Apt.%20No%3A19%20Kat%3A7%20D%3A38%2C%2034365%20%C5%9Ei%C5%9Fli%2F%C4%B0stanbul" target="_blank" rel="noopener">Google Haritalar'da Aç</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid-2">
+        <div class="card" style="padding:22px">
+          <h2 style="margin:0 0 8px">Sık Sorulanlar</h2>
+          <details><summary>Yanımda ne getirmeliyim?</summary><p>Not defteri ve kalem yeterli.</p></details>
+          <details><summary>Kontenjan var mı?</summary><p>Evet, sınırlı sayıda katılımcı alınacaktır. Erken kayıt önerilir.</p></details>
+          <details><summary>Geç kalırsam?</summary><p>Başlangıç 13:00. 10 dakika önce salonda olmanı öneririz.</p></details>
+        </div>
+        <div class="card" style="padding:22px">
+          <h2 style="margin:0 0 8px">İletişim</h2>
+          <p>WhatsApp üzerinden sorularını yazabilirsin.</p>
+          <p><a class="btn btn-ghost" href="https://wa.me/905446697195" target="_blank" rel="noopener">WhatsApp'tan Yaz</a></p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container" style="padding:0">
+        <p>© <span id="y"></span> Nişantaşı Bars Studio • Hollywood Tekniğiyle Uygulamalı Yazarlık Atölyesi</p>
+      </div>
+    </footer>
+  </div>
+
+  
+</body>
+</html>
